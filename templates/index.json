@@ -33,7 +33,7 @@
         "badge_2_line_2": "Ready in moments",
         "badge_2_icon_asset": "pups-badge-style-icon.svg",
         "desktop_image": "shopify://shop_images/pups_hero_white_wall_1.png",
-        "mobile_image": "shopify://shop_images/home_hero_image_mobile_2x_088429c1-d739-406f-88cb-94a628d84541.webp",
+        "mobile_image": "shopify://shop_images/pups_hero_white_wall_9-29_sharper.jpg",
         "desktop_image_asset": "hero-pups-desktop.png",
         "mobile_image_asset": "hero-pups-mobile.png",
         "image_alt": "White fluffy dog wearing a beret at a Parisian café with the Eiffel Tower in the background",
@@ -42,7 +42,7 @@
         "accent_color": "#ee7817",
         "brand_color": "#321c41",
         "muted_color": "#605c64",
-        "badge_background": "#faf8f0"
+        "badge_background": "#EEE9D7"
       }
     },
     "featured_collections_home": {
