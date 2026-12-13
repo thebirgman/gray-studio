@@ -32,7 +32,7 @@
         "badge_2_line_1": "Soft impressionist style",
         "badge_2_line_2": "Ready in moments",
         "badge_2_icon_asset": "pups-badge-style-icon.svg",
-        "desktop_image": "shopify://shop_images/pups_hero_white_wall_1.png",
+        "desktop_image": "shopify://shop_images/pups_hero_white_wall_3.jpg",
         "mobile_image": "shopify://shop_images/pups_hero_white_wall_9-29_sharper.jpg",
         "desktop_image_asset": "hero-pups-desktop.png",
         "mobile_image_asset": "hero-pups-mobile.png",
@@ -42,7 +42,7 @@
         "accent_color": "#ee7817",
         "brand_color": "#321c41",
         "muted_color": "#605c64",
-        "badge_background": "#EEE9D7"
+        "badge_background": "#eee9d7"
       }
     },
     "featured_collections_home": {
